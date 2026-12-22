@@ -1,0 +1,14 @@
+---
+name: product-verification
+description: Verify product behavior before handoff or release through task walkthroughs, UI and accessibility checks, automated tests and rollback planning.
+---
+
+# Verify from the user's starting point
+
+Build a matrix of scenario, fixture, expected visible result, durable effect, forbidden effect and evidence. Use realistic synthetic data. Trace each requested outcome to at least one check. Mark planned, passed, failed and blocked separately.
+
+1. Start at the normal entry point without a deep link. Find the action by its label, complete it, refresh, return and confirm persistence. Switch roles. Try cancellation, back, repeated submit, timeout and recovery. Check for duplicate effects. Distinguish evaluator walkthroughs from real user testing.
+2. Run project-native checks including focused domain tests, integration tests at storage and provider boundaries and an end-to-end critical path when available. Use controlled clocks for schedules. Exercise concurrent edits and late responses. Compare baseline failures before attributing regressions.
+3. Render narrow and wide screens with empty, crowded and failed data. Inspect screenshots for clipped text, obscured actions, shifting layout, inconsistent components and accidental filler. Verify tab order, visible focus, dialog return, accessible names, error announcement, zoom, contrast and non-color signals against [WCAG 2.2](https://www.w3.org/TR/WCAG22/). Automated checks cover only part of this.
+4. Check relevant performance on representative data, query counts and degraded networks. Compare against project budgets or report measured baselines. For releases identify rollout scope, migration compatibility, failure indicators, owner, pause mechanism and recovery. Include queued work and irreversible external effects.
+5. Fix scoped defects and rerun affected checks. Report commands, actual results, evidence paths, outstanding risks and a release recommendation. Treat data exposure, lost work and unintended sends as blockers. A passing build cannot establish usability. If execution is unavailable provide reproducible checks and state what remains unverified.
