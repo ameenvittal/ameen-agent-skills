@@ -36,7 +36,7 @@ Run the same prompt with and without the pack against the same checkout. Compare
 
 ## Second review · what the first seven skills left implicit
 
-The pack now has ten skills. Three decisions benefit from separate instructions because they involve different evidence and can be requested independently. The other additions stay inside their existing specialists. These are design inferences from documentation and repository material, not comparative performance claims.
+This review brought the pack to ten skills. Three decisions benefit from separate instructions because they involve different evidence and can be requested independently. The other additions stay inside their existing specialists. These are design inferences from documentation and repository material, not comparative performance claims.
 
 ### Carry decisions into code
 
@@ -88,3 +88,16 @@ The revised prototype explained matches, bounded the scrollable conversation and
 A fresh agent used the ten-skill pack before the visual-direction addition. Given only the small standalone WhatsApp automation brief, it produced a rule list and a test chat. The first matching rule answered “Hello, are you open?” with only a greeting. Deleting the first record reassigned category icons and lost keyboard focus. Valid JSON with the wrong structure silently fell back to examples. The updated guidance targets these specific cases.
 
 The reviewed local page added a separate state selector. Chrome checks at 320, 390 and 1,380 CSS pixels entered and exited 17 fixtures, retained the sample draft, and exercised rule creation, invalid keywords, deletion, focus, reload and retesting. Browser storage faults and offline mode were also injected separately. These checks do not establish real authentication, HTTP responses, provider behavior or the effect of the new skill on a future build.
+
+### Third one-page trial · visual direction
+
+The eleven-skill agent and the earlier ten-skill agent each received a fresh one-page WhatsApp automation brief. The new page kept the same list and adjacent chat, added visible edit icons and highlighted the matching keyword. It started with four rows instead of five. The first screen alone hid the cost of stacking the panels.
+
+Chrome measurements below use CSS pixels from the document top to the test input. The controlled pass added a fifth Pricing rule to the new page. Counts match, but the rule text and fonts still differ.
+
+| Viewport | Previous, five | New, four | New, five |
+| --- | ---: | ---: | ---: |
+| 390 × 844 | 1081 | 1044 | 1120 |
+| 820 × 820 | 699 | 1034 | 1120 |
+
+On the 390px screen two keyword summaries clipped with five rules. The mixed message “Hi, are you open?” selected the welcome rule. Pausing it left the old result displayed until retest. These observations motivate checks for content parity, intermediate widths, competing intents and stale results. No participants were involved and one generation cannot establish a causal effect of the skill.
