@@ -76,3 +76,15 @@ The revised prototype explained matches, bounded the scrollable conversation and
 - [GOV.UK page not found](https://design-system.service.gov.uk/patterns/page-not-found-pages/), [service unavailable](https://design-system.service.gov.uk/patterns/service-unavailable-pages/) and [error summary](https://design-system.service.gov.uk/components/error-summary/) informed separate recovery paths for broken links, outages and correctable input.
 - [W3C status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) informed non-disruptive feedback for dynamic updates.
 - MDN documents [resource concealment with 404](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403) and [rate-limit handling](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429). Use the service contract to decide which details can be disclosed and when a retry is valid.
+
+## Visual design review
+
+[Anthropic frontend design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md), [Impeccable](https://github.com/pbakaus/impeccable) and [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) informed the separation between choosing a visual direction, critiquing a render and codifying reusable decisions. Compare directions with the same task and content so the comparison exposes hierarchy and density.
+
+[Carbon typography](https://carbondesignsystem.com/elements/typography/overview/) distinguishes productive and expressive use. [Design Tokens Community Group](https://www.designtokens.org/tr/2025.10/format/) describes aliases between token values. [W3C contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) provides measurable checks for text. The examples in the system guide are illustrative choices.
+
+### Second one-page trial · editable rules
+
+A fresh agent used the ten-skill pack before the visual-direction addition. Given only the small standalone WhatsApp automation brief, it produced a rule list and a test chat. The first matching rule answered “Hello, are you open?” with only a greeting. Deleting the first record reassigned category icons and lost keyboard focus. Valid JSON with the wrong structure silently fell back to examples. The updated guidance targets these specific cases.
+
+The reviewed local page added a separate state selector. Chrome checks at 320, 390 and 1,380 CSS pixels entered and exited 17 fixtures, retained the sample draft, and exercised rule creation, invalid keywords, deletion, focus, reload and retesting. Browser storage faults and offline mode were also injected separately. These checks do not establish real authentication, HTTP responses, provider behavior or the effect of the new skill on a future build.

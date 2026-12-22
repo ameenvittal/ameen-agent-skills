@@ -1,6 +1,6 @@
 # Software development
 
-For the full workflow, copy all ten folders listed below as siblings and invoke `$product-build`. Each specialist can also run independently.
+For the full workflow, copy all eleven folders listed below as siblings and invoke `$product-build`. Each specialist can also run independently.
 
 ## Try it
 
@@ -29,6 +29,7 @@ See [screen states and recovery](interface-system/references/screen-states.md) f
 | [workflow-design](workflow-design/SKILL.md) | Where do actions belong and how many screens earn their place? |
 | [prototype-testing](prototype-testing/SKILL.md) | Which layout works better for the same task and how can we test it? |
 | [integration-design](integration-design/SKILL.md) | How does a connector behave from installation through removal? |
+| [visual-direction](visual-direction/SKILL.md) | Which composition, typography and visual identity fit the product? |
 | [interface-system](interface-system/SKILL.md) | Which components, tokens and words make this coherent? |
 | [software-architecture](software-architecture/SKILL.md) | How should this fit the language, data and repository? |
 | [secure-delivery](secure-delivery/SKILL.md) | Who can do what and how do we prove isolation? |

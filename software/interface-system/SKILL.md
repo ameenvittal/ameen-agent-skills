@@ -5,6 +5,8 @@ description: Create or extend a design system, implement cohesive UI, remove gen
 
 # Establish the visual language
 
+When creating or extending a design system, follow [the system contract](references/system.md) for concrete foundations, semantic roles, component behaviors and proof on a real screen.
+
 Inspect adjacent screens, component imports, tokens, accessible primitives and brand assets. Identify what to reuse and where the same intent has drifted. For a new product, choose a direction grounded in its audience, working conditions and content. A queue for dispatchers needs scan density and stable columns. A first booking needs a readable sequence and clear commitments.
 
 1. Compose the hardest representative view in grayscale with realistic longest values. Establish reading order, alignment grid, density, grouping, whitespace and dominant task. Test what remains visible at the smallest supported width. Reserve emphasis for decisions. On a public website establish the offer, actual product evidence and next action in the visitor's question order.

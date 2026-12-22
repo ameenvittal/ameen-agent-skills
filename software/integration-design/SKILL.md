@@ -41,3 +41,5 @@ Test two tenants, expired connection mid-draft, a late callback after removal, r
 ## Explain why a rule fired
 
 For configurable triggers, define a positive example, a close non-match and an ambiguous case before implementing. Make the match policy visible beside the input. A keyword “open” may match “OPEN?” yet accidentally fire on “unopened” with substring matching. Pick semantics suited to the task and languages. Consider punctuation, phrases, overlapping conditions and multiple matches. Show which condition fired or why execution was skipped. Use the same evaluator for preview and execution when both exist. Label any approximations.
+
+When more than one rule can match, test a single input containing both a broad and a specific intent. Explain the winner and how ties resolve. Decide whether specificity, explicit priority, clarification or multiple actions best fits the risk. Avoid silently using incidental list order. After a rule changes, distinguish historical results from current predictions and make retesting easy.
