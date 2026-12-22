@@ -19,3 +19,7 @@ Inspect adjacent screens, component imports, tokens, accessible primitives and b
 For an existing UI, produce a short comparison of the same intent across screens. Record component path, variant, token overrides and behavioral differences. A Save button that looks identical but allows repeated submissions is still inconsistent. Consolidate the shared behavior and preserve intentional differences. If the project has stories or a component gallery, add the missing high-risk examples there. Otherwise exercise actual screens.
 
 Compare rendered states at identical viewport, font loading, theme, clock and fixture. Inspect changed regions before accepting a new baseline. Test long names, zero versus unknown amounts, localized dates, RTL when supported and focus after a modal closes. A screenshot cannot show whether the correct element received focus.
+
+## Design beyond the populated screen
+
+For asynchronous views, forms and routed screens, use [screen states and recovery](references/screen-states.md). Implement applicable skeletons, empty states, field and panel failures, not-found pages and service fallbacks alongside the primary view. Reuse the product's components and recovery actions. Render representative transitions, including how the user gets back to work.

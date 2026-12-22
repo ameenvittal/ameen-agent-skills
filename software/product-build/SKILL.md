@@ -14,7 +14,7 @@ For existing work, read the latest accepted decisions and inspect the diff. Iden
    - When the structure is uncertain or a redesign keeps repeating, [compare prototypes](../prototype-testing/SKILL.md) using the same task and data.
    - For optional providers or automation, [design the integration lifecycle](../integration-design/SKILL.md) before choosing extension points.
 3. [Check engineering feasibility](../software-architecture/SKILL.md) and [risk](../secure-delivery/SKILL.md) early. Feed permission, latency, offline and provider constraints back into the flow.
-4. [Define the UI system](../interface-system/SKILL.md) on one representative task before multiplying screens. Prototype the highest uncertainty first. For planning, finish with a concrete sketch, states, build order and acceptance checks. For prototypes, label simulated behavior.
+4. [Define the UI system](../interface-system/SKILL.md) on one representative task before multiplying screens. For routed or asynchronous UI, include applicable loading, empty, missing, denied and failed states in the plan. Build the recovery paths with the primary view and exercise them before handoff. Prototype the highest uncertainty first. For planning, finish with a concrete sketch, states, build order and acceptance checks. For prototypes, label simulated behavior.
 5. For builds, implement one working path through storage and UI, then complete remaining requested paths. Run [verification](../product-verification/SKILL.md) against the original scenario after each meaningful slice. Fix failures at the stage that caused them.
 
 6. For production changes, [assess release readiness](../release-readiness/SKILL.md) and define how to detect and contain harm.

@@ -25,3 +25,5 @@ For a worked integration decision see [the reminder example](references/reminder
 When deciding between saved views, queues, panels and routes, consult [surface choices and two worked layouts](references/surfaces.md). For each proposed destination name its entry point, primary decision and way back. Test whether a new user arriving via a deep link can identify their current workspace and object.
 
 For a live editor, distinguish the draft being previewed from the saved configuration and the state actually in effect. Show what an edit or pause affects before commitment. Provide a route back to the saved version without retyping. On narrow screens check whether users can find and reach the test action when the preview stacks below the form.
+
+For each relevant entry point trace cold load, direct link to a missing object, loss of access and a failed dependency. Decide whether the affected scope is a field, action, region or entire route. Name the real recovery destination and what draft, filter or selection survives. Separate fallback states from new navigation destinations.

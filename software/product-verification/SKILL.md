@@ -20,3 +20,9 @@ Repeat the task with existing records, stale tabs and a different permission lev
 For a reported defect, reproduce it first where possible, isolate the smallest failing case, add a regression check and verify adjacent paths after the fix. Record any inability to reproduce instead of guessing at a cause.
 
 For interactive previews, test a near-miss as well as a match. Change the rule with the sample still present, check the explanation, discard, save a different state and reload. At maximum permitted input length, confirm the result remains readable and the next action stays reachable without traversing the entire output. Check vertical displacement as well as horizontal overflow. For offline demos, verify that simulated actions produce no external requests.
+
+## Exercise fallback states
+
+Use deterministic fixtures or local request interception on affected routes. Delay the first read, resolve to data and then to zero results in separate runs. Fail a refresh with content visible, fail one panel, and navigate away before a delayed response arrives. Confirm stale responses cannot replace newer data. Check skeleton geometry, reduced motion, focus, status announcements and removal of busy indicators on every exit.
+
+Open an unknown URL and a missing record directly and through navigation. Check title, heading, HTTP status where applicable and a working exit without browser history. Exercise expired sessions, denied access, offline, rate limiting, conflicts and server failures where supported. Trigger the actual recovery control and verify preserved drafts, restored content and absence of duplicate writes. Record which transitions ran and which were simulated or untested.

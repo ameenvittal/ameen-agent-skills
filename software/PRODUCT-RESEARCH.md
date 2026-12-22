@@ -69,3 +69,10 @@ Try “Our invoice app needs optional accounting sync. Staff keep missing failur
 A fresh agent received the coordinator and a request for a small, single-file WhatsApp automation interface. It chose one keyword rule and a simulated conversation. In Chrome the initial substring matcher replied to “Can I return an unopened box?” because the rule included “open”. A 1,000-character reply also pushed the desktop test field below the viewport. The preview updated before Save without identifying itself as a draft.
 
 The revised prototype explained matches, bounded the scrollable conversation and added draft feedback and discard. A browser replay at 320, 390 and 1,380 CSS pixels checked near-misses, case, phrases, Arabic examples, long replies, discard, pause, local save and reload. This was a local interaction test. Live WhatsApp delivery, participant usability and the effect of revised instructions on future generations remain untested.
+
+## Screen states and recovery
+
+- [Carbon loading patterns](https://carbondesignsystem.com/patterns/loading-pattern/) informed the distinction between an initial skeleton, regional loading and progressive content.
+- [GOV.UK page not found](https://design-system.service.gov.uk/patterns/page-not-found-pages/), [service unavailable](https://design-system.service.gov.uk/patterns/service-unavailable-pages/) and [error summary](https://design-system.service.gov.uk/components/error-summary/) informed separate recovery paths for broken links, outages and correctable input.
+- [W3C status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) informed non-disruptive feedback for dynamic updates.
+- MDN documents [resource concealment with 404](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403) and [rate-limit handling](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429). Use the service contract to decide which details can be disclosed and when a retry is valid.

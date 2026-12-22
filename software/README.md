@@ -16,6 +16,10 @@ For the full workflow, copy all ten folders listed below as siblings and invoke 
 
 > $release-readiness Assess whether our new reminder worker is safe to enable. Identify missing evidence and a recovery plan.
 
+> $interface-system Design the loading skeleton, empty list, missing record and failed refresh for our automation editor. Keep the draft usable if history fails.
+
+See [screen states and recovery](interface-system/references/screen-states.md) for choices, examples and accessibility checks.
+
 ## Choose a starting point
 
 | Skill | Main decision |
