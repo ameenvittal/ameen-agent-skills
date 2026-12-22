@@ -24,3 +24,9 @@ Adapt idioms to the detected ecosystem. These are starting points.
 Specify identifiers, tenant ownership, constraints, transitions, time zones, indexes for actual queries, request/response examples and compatibility. Map pending, stale, rejected and uncertain results to visible states. For background effects define deduplication scope, cancellation, bounded retries, reconciliation, ordering and who handles exhausted work. A local unique key alone cannot guarantee exactly-once delivery at a remote provider.
 
 Start with a test of the riskiest behavior. Implement a thin end-to-end path, exercise it, then add remaining states. Keep migrations compatible with old readers during rollout. Plan backfill, verification, cutover and recovery before retiring old data. Document decisions with rejected options and revisit conditions. Avoid unrelated refactors.
+
+## Make changes reviewable
+
+For a substantial change, map each changed behavior to the old contract, new contract, affected consumers, files, test and recovery path. Inventory API clients, stored drafts, scheduled jobs and older app versions as applicable. Specify compatibility for missing fields, pagination, timeouts and error codes. Check query growth on lists, avoid unbounded reads and measure before caching.
+
+During review read the actual diff against the accepted scenarios. Trace one call from an untrusted boundary to its effect. Look for a second entry point bypassing a guard, partial writes, changed defaults and hidden dependencies. Report findings with location, consequence and a reproducing case. Keep unrelated cleanup separate.

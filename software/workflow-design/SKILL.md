@@ -21,3 +21,5 @@ For a rethink, set color and type aside. Show before and after paths plus what m
 - Sketch the chosen screen with realistic labels in reading order, including primary action and a failure. Walk through empty, populated, pending, partial, denied, disconnected and retry states where applicable. Specify mobile order, back behavior and keyboard focus. Hand off a route inventory, action placements and scenario traces.
 
 For a worked integration decision see [the reminder example](references/reminders.md).
+
+When deciding between saved views, queues, panels and routes, consult [surface choices and two worked layouts](references/surfaces.md). For each proposed destination name its entry point, primary decision and way back. Test whether a new user arriving via a deep link can identify their current workspace and object.

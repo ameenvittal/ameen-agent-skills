@@ -12,3 +12,7 @@ Trace sensitive data from collection through storage, processing, logs, backups 
 - For OAuth bind authorization to the initiating session and intended workspace using the provider's supported flow. For callbacks verify authenticity using the official SDK or documented procedure before trusting input. Bind the event to the registered account, deduplicate and handle late events. Bound payload size, work and retries.
 - For messaging, verify current provider rules and applicable consent requirements. Recheck eligibility, suppression, connection and cancellation at execution. Limit volume and cost. Record actor, outcome and safe correlation ID. Minimize content and identifiers in diagnostics. Define retention and deletion ownership.
 - Test locally with synthetic identities and provider doubles. Cover revoked access, duplicate callbacks, malformed data and isolation between two workspaces. Inspect dependency changes and run available defensive checks. Document what still needs a sandbox or specialist review. Keep real messages, credential changes and production mutations outside tests.
+
+## Include indirect access
+
+Check sensitive fields in search results, counts, exports, notifications, error reports and analytics. Verify isolation after account switching and role removal, including cached screens and stale links. For integrations distinguish the installing admin, acting user and service identity. Record who owns active rules when the installer leaves. Verify that revoked credentials cannot be silently replaced with a broader identity.

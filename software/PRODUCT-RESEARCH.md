@@ -12,7 +12,7 @@ This is a synthesis of public documentation and repository material. Product beh
 | [gstack](https://github.com/garrytan/gstack) | Product judgment, engineering review and QA ask different questions. Give each a distinct decision. |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Separate critique from visual polish. Check for generic styling and language on rendered screens. |
 
-The seven folders combine one coordinator with six independently useful decisions. Structural redesign belongs with workflow design because both allocate tasks to surfaces. Copy and component review belong together because both express intent. Security shapes the plan before code, while verification checks the result. No third-party suite is required.
+The original seven folders combined one coordinator with six independently useful decisions. Structural redesign belongs with workflow design because both allocate tasks to surfaces. Copy and component review belong together because both express intent. Security shapes the plan before code, while verification checks the result. No third-party suite is required.
 
 ## How products place capabilities
 
@@ -33,3 +33,33 @@ Run the same prompt with and without the pack against the same checkout. Compare
 - “Add an optional SMS provider to a multi-tenant scheduler.” Check whether a disconnected account, canceled appointment and duplicate event have safe outcomes. Reject a design that ends at connection.
 - “Clean up invoices and customers.” Compare both views at narrow and wide widths. Check repeated intents use the same source component, copy conveys consequences and keyboard focus survives errors.
 - “Change one button label.” Check that the agent avoids architecture work and unrelated redesign.
+
+## Second review · what the first seven skills left implicit
+
+The pack now has ten skills. Three decisions benefit from separate instructions because they involve different evidence and can be requested independently. The other additions stay inside their existing specialists. These are design inferences from documentation and repository material, not comparative performance claims.
+
+### Carry decisions into code
+
+- [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) emphasizes preserving decisions across stages. [OpenSpec](https://github.com/Fission-AI/OpenSpec) groups proposal, specification, design and tasks around a change. We carry a scenario through the work and track compatibility for existing users without requiring a document tree.
+- [Addy Osmani’s engineering skills](https://github.com/addyosmani/agent-skills) treat review as a separate activity. Our architecture guide now asks for a diff review grounded in a reproducing case.
+- [Anthropic’s frontend design skill](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) addresses intentional writing and design. Our review checks whether a label changes what someone can understand or do.
+
+### Decide where work belongs
+
+| Observed pattern | Decision to test |
+| --- | --- |
+| [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/managing-your-views) can save filtered and grouped views. | Can a saved view remove a proposed page? |
+| [Linear Triage](https://linear.app/docs/triage) supports deferral and resurfacing on new activity. | Does an exception have an owner and a reliable return condition? |
+| [GOV.UK question pages](https://design-system.service.gov.uk/patterns/question-pages/) and [check answers](https://design-system.service.gov.uk/patterns/check-answers/) separate input from final review. | Can someone change an earlier answer without starting over or skipping a new dependency? |
+| [GitHub Apps](https://docs.github.com/en/apps/using-github-apps/reviewing-and-modifying-installed-github-apps) distinguishes suspension, access changes and removal. | Which permissions and jobs survive a pause? |
+| [Stripe idempotency](https://docs.stripe.com/api/idempotent_requests) specifies provider-specific key behavior and retention. | When can a request safely repeat? Verify the actual provider before transferring this pattern. |
+
+### Test the result
+
+- [GOV.UK moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) informed the neutral task and observation protocol in [prototype testing](prototype-testing/SKILL.md).
+- [Storybook visual testing](https://storybook.js.org/docs/writing-tests/visual-testing) and [Playwright best practices](https://playwright.dev/docs/best-practices) inform complementary rendered and behavioral checks. [WAI dialog guidance](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) and [form notifications](https://www.w3.org/WAI/tutorials/forms/notifications/) cover focus and actionable errors.
+- [Google SRE canary releases](https://sre.google/workbook/canarying-releases/) and [Web Vitals](https://web.dev/articles/vitals) informed rollout comparisons and the distinction between lab and field evidence.
+
+### Additional evaluation
+
+Try “Our invoice app needs optional accounting sync. Staff keep missing failures. Rethink it and plan the launch.” Compare against the [surface examples](workflow-design/references/surfaces.md) after the trial. Check whether the answer separates rejection from uncertainty, names a recovery owner, compares two paths on common data and specifies what stops rollout. Treat an agent exercise as a check of instructions only. Real usability and provider behavior still need observation.

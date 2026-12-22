@@ -12,3 +12,9 @@ Build a matrix of scenario, fixture, expected visible result, durable effect, fo
 3. Render narrow and wide screens with empty, crowded and failed data. Inspect screenshots for clipped text, obscured actions, shifting layout, inconsistent components and accidental filler. Verify tab order, visible focus, dialog return, accessible names, error announcement, zoom, contrast and non-color signals against [WCAG 2.2](https://www.w3.org/TR/WCAG22/). Automated checks cover only part of this.
 4. Check relevant performance on representative data, query counts and degraded networks. Compare against project budgets or report measured baselines. For releases identify rollout scope, migration compatibility, failure indicators, owner, pause mechanism and recovery. Include queued work and irreversible external effects.
 5. Fix scoped defects and rerun affected checks. Report commands, actual results, evidence paths, outstanding risks and a release recommendation. Treat data exposure, lost work and unintended sends as blockers. A passing build cannot establish usability. If execution is unavailable provide reproducible checks and state what remains unverified.
+
+## Check the second visit
+
+Repeat the task with existing records, stale tabs and a different permission level. Exercise direct URLs, Back, refresh, interrupted setup and return after session expiry. Verify empty, filtered-empty and permission-denied results lead to distinct next steps. For web automation use isolated fixtures, accessible role/name locators and observable results. Avoid fixed sleeps. Confirm that visible success matches durable state and that retries cannot hide intermittent failures.
+
+For a reported defect, reproduce it first where possible, isolate the smallest failing case, add a regression check and verify adjacent paths after the fix. Record any inability to reproduce instead of guessing at a cause.
