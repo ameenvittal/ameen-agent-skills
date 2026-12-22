@@ -1,0 +1,4 @@
+interface:
+  display_name: "X (Twitter) Growth"
+  short_description: "Draft tweets, threads, replies and short product demos"
+  default_prompt: "Use $twitter-growth to turn my demo into a tweet and a short script."
