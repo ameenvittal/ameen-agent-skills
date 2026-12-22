@@ -23,3 +23,5 @@ For a rethink, set color and type aside. Show before and after paths plus what m
 For a worked integration decision see [the reminder example](references/reminders.md).
 
 When deciding between saved views, queues, panels and routes, consult [surface choices and two worked layouts](references/surfaces.md). For each proposed destination name its entry point, primary decision and way back. Test whether a new user arriving via a deep link can identify their current workspace and object.
+
+For a live editor, distinguish the draft being previewed from the saved configuration and the state actually in effect. Show what an edit or pause affects before commitment. Provide a route back to the saved version without retyping. On narrow screens check whether users can find and reach the test action when the preview stacks below the form.

@@ -37,3 +37,7 @@ Define each transition's actor, server guard, durable record and visible feedbac
 Use the provider's documented limits for deduplication, event ordering, retry windows and status lookup. Scope identifiers to tenant, installation and logical operation. Recheck authority immediately before execution. On an ambiguous outcome, reconcile before retry. If reconciliation is impossible, surface uncertainty for review. Do not promise recall for work already accepted.
 
 Test two tenants, expired connection mid-draft, a late callback after removal, repeat clicks, cancellation while queued and a provider timeout after acceptance. On uninstall stop future dispatch, invalidate access, clean up subscriptions, explain retained records and apply the agreed deletion policy. Reconnection must expose pending work and let authorized users decide whether stale work remains valid.
+
+## Explain why a rule fired
+
+For configurable triggers, define a positive example, a close non-match and an ambiguous case before implementing. Make the match policy visible beside the input. A keyword “open” may match “OPEN?” yet accidentally fire on “unopened” with substring matching. Pick semantics suited to the task and languages. Consider punctuation, phrases, overlapping conditions and multiple matches. Show which condition fired or why execution was skipped. Use the same evaluator for preview and execution when both exist. Label any approximations.

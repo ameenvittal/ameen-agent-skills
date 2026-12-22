@@ -63,3 +63,9 @@ The pack now has ten skills. Three decisions benefit from separate instructions 
 ### Additional evaluation
 
 Try “Our invoice app needs optional accounting sync. Staff keep missing failures. Rethink it and plan the launch.” Compare against the [surface examples](workflow-design/references/surfaces.md) after the trial. Check whether the answer separates rejection from uncertainty, names a recovery owner, compares two paths on common data and specifies what stops rollout. Treat an agent exercise as a check of instructions only. Real usability and provider behavior still need observation.
+
+### One-page trial · WhatsApp automation
+
+A fresh agent received the coordinator and a request for a small, single-file WhatsApp automation interface. It chose one keyword rule and a simulated conversation. In Chrome the initial substring matcher replied to “Can I return an unopened box?” because the rule included “open”. A 1,000-character reply also pushed the desktop test field below the viewport. The preview updated before Save without identifying itself as a draft.
+
+The revised prototype explained matches, bounded the scrollable conversation and added draft feedback and discard. A browser replay at 320, 390 and 1,380 CSS pixels checked near-misses, case, phrases, Arabic examples, long replies, discard, pause, local save and reload. This was a local interaction test. Live WhatsApp delivery, participant usability and the effect of revised instructions on future generations remain untested.
