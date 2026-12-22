@@ -26,6 +26,16 @@ Do not force an obstacle, surprise or emotional arc into an ordinary day. An unf
 - Give the first useful detail early. Use transitions that naturally connect one beat to the next. Pay off any question in the same video; don't make viewers wait through filler.
 - Match the ending to the promise. A natural reflection, demonstration, or next step is enough. Add a CTA only if genuinely relevant.
 
+## Adapt a source into a spoken scene
+
+For transcript-based work, identify what the opening promises, where the viewer sees proof and what they can do afterward. Remove sponsor reads and biography that do not serve the requested piece. Replace borrowed milestones with a real object or decision. If the evidence is pending, write a test in future tense.
+
+For example, a planned rehearsal could sound like this:
+
+> I’m going to give two volunteers the same test ticket. They’ll scan it at different gates. I want to check two things. Does the count go up only once? And does the second volunteer know what to do next?
+
+After filming, replace the question with the observed outcome only if the recording supports it. For a personal LinkedIn story, add the decision this changed. For X, keep the one test a developer can repeat. When installed, use linkedin-growth or twitter-growth for the final platform edit.
+
 ## Default: voice-over documentary about real work
 Ameen wants to record his real activities and narrate them later. Write the narration to work with observable footage, not as an unrelated lecture. For example, if he is actually debugging, record the safe-to-share problem, the attempt and the result. The voice-over can explain why the decision mattered instead of saying merely "now I'm typing." If a real activity has not occurred yet, present it as a filming plan or placeholder, not a completed event.
 

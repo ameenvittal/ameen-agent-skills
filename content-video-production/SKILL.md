@@ -47,6 +47,14 @@ After the timeline, list the shots in order of when they can be captured, groupe
 - Screen recording: hide notifications, accounts, secrets, client data and private student information. Use authorized demo/staging data. Never record another person without appropriate permission. Do not reveal private infrastructure or credentials.
 - Narration: record after reviewing footage when documenting a day; refine the script to what actually happened. Use a quiet room, close microphone, consistent distance and a short test. Record in small natural sentences and leave pauses. Keep natural sound if it adds context.
 
+## Capture evidence for multiple edits
+
+For a test or comparison, record the starting state, uninterrupted action and final state in one master take. Capture close-ups afterward. Label reenactments and keep them separate from evidence. Use dummy records, hide notifications and inspect readable codes before sharing.
+
+For a two-gate rehearsal, frame both phones together, record the initial attendance count, scan the dummy ticket on both devices and hold on both responses. Record the refreshed count. A solo creator can borrow a stand and use a timer. If only one phone is available, label the demonstration a sequential retry and leave simultaneous behavior unverified.
+
+Save a legible still with a one-sentence description for LinkedIn, a short captioned action clip for X and the continuous sequence for the narrated edit. Reframe only when both outcomes remain readable.
+
 ## Editing handoff
 1. Organize clips by task, label useful takes, and keep the original files. Choose the footage that actually provides proof.
 2. Record and trim voice-over; assemble the story around that audio. Use the scene plan to align footage sentence by sentence. If the footage contradicts the narration, correct the narration.

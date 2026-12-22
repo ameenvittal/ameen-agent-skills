@@ -27,6 +27,14 @@ Ameen Decodes is the personal creator brand. Festie is college-event SaaS. Outdo
 
 For company pages: focus on the customer's workflows, demos, use cases, verified evidence and frequently asked questions. For Ameen's personal page: prioritize experience, learning, and a useful thought. His clothing and background are normal parts of his life, not novelty bait.
 
+## Turn recurring questions into briefs
+
+Review available support questions, comments, demos and approved notes. Remove identifying details. For each promising idea, record the reader’s question, where it came from, the decision at stake, the proof available and the gap to resolve. Distinguish an actual question from a hypothesis. Favor recurring problems with demonstrable answers.
+
+Separate search intent from a reason to share. “How do I test duplicate ticket scans?” supports a searchable walkthrough. “A two-phone rehearsal for gate volunteers” gives a team lead something to forward. Both can use one safe demo. If the only evidence is another creator’s success, plan a test before making a claim.
+
+When reviewing transcripts, separate the speaker’s story, teaching method, sales pitch and unsupported causal claims. Mark uncertain auto-captioned names or numbers. Keep the original source with the notes. Use Ameen’s own writing samples for voice and his own work for proof.
+
 ## Packaging before production
 For the selected idea, define:
 - one sentence: who needs this, what they'll learn or feel, and why it matters now;

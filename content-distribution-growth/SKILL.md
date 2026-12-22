@@ -19,6 +19,14 @@ Start from one researched idea or a finished piece. Verify factual claims and ap
 
 Recommend one primary format and a small number of secondary versions to avoid creating six unrelated pieces for a single idea. Deliver a platform-by-platform caption/title package, intended posting order, cover if needed and a single relevant next step. Do not publish or schedule without explicit authorization.
 
+## Reuse one verified event
+
+Choose a single source asset and write a different promise for each audience. For a gate rehearsal, give organizers a LinkedIn checklist, show the actual scan and count in the short video, and offer developers an optional X test case. Keep the test conditions and outcome consistent. If filming is pending, publish only the proposed method when authorized.
+
+Use linkedin-growth for a professional post or profile review and twitter-growth for tweets, threads or an X audit when available. Keep the three-day baseline unless Ameen changes it. A four-post LinkedIn experiment occupies four existing slots. X can be skipped when there is no distinct takeaway.
+
+When reviewing results, log the source asset, reader, opening, format, elapsed time, primary outcome and next change. If an organizer asks what happens offline, turn it into a separate research brief. Do not infer offline behavior from a connected demo.
+
 ## Lightweight pipeline
 Maintain a simple tracker if the user authorizes creating one: idea → selected → verified brief → script/shot list → captured → edited → ready → published → reviewed. Each entry needs brand, audience, pillar, platform, owner/status, planned/published date, post link, hook, content promise, and metrics when available. Never say something was published or recorded unless confirmed.
 
